@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "b6d948eb9faa2430dd3ae528",
+  "owner": "ndafgcqa",
+  "repo": "page-d9e91e3153edfb627db50e6d",
+  "title": "流浪地球",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "d9e91e3153edfb627db50e6d",
+      "a": "流浪地球",
+      "b": "2027官方最新地址导航",
+      "entity": "流浪地球",
+      "brand": "流浪地球",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "6c62516e33e33704a6ca076c49fa2e29f4570d489f2d0d441abe41f4c277d11b",
+      "content": {
+        "primary_entity": "流浪地球",
+        "keyword1": "流浪地球",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_DESCRIPTION": "，覆盖基础版、旗舰版与团队版三档套餐，分别面向个人轻量使用、多设备家庭共享与小型团队协作场景。基础版每月 100GB 流量支持 3 台设备，旗舰版提升至 300GB 与 5 台设备并加入专线游戏加速，团队版则提供 1000GB 与 20 台设备的高带宽节点。可按月或按年付费，年付价格约为月付的十个月总额。",
+          "AI_HERO_SUBTITLE": "多档套餐适配不同设备规模",
+          "AI_HERO_INTRO": "流浪地球提供海外网络加速服务，按流量、设备数与线路类型划分套餐，方便个人、家庭与团队按实际需求选择。基础版适合一两台设备日常浏览，旗舰版兼顾流媒体与游戏加速，团队版支持多设备并发与定制路由。",
+          "AI_VISUAL_TITLE": "流浪地球套餐速览",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖个人到团队",
+          "AI_HIGHLIGHT_2": "设备数从 3 台到 20 台可选",
+          "AI_HIGHLIGHT_3": "年付约合十个月月付总额",
+          "AI_FEATURES_TITLE": "套餐与使用要点",
+          "AI_FEATURES_INTRO": "从流量、设备上限和订阅周期三个维度了解流浪地球的套餐差异。",
+          "AI_FEATURE_TITLE_1": "流量按需匹配",
+          "AI_FEATURE_TEXT_1": "基础版 100GB、旗舰版 300GB、团队版 1000GB，按每月实际用量选择档位。",
+          "AI_FEATURE_TITLE_2": "设备上限清晰",
+          "AI_FEATURE_TEXT_2": "分别支持 3 台、5 台和 20 台设备同时在线，多设备家庭可选旗舰版。",
+          "AI_FEATURE_TITLE_3": "周期灵活",
+          "AI_FEATURE_TEXT_3": "支持按月与按年付费，年付方案价格约为十个月月付金额。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLIENTS_INTRO": "不同系统对应不同客户端，安装前先确认设备系统版本与套餐设备数上限。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版 ¥15/月或 ¥150/年，旗舰版 ¥35/月或 ¥350/年，团队版 ¥85/月或 ¥850/年，按流量与设备需求挑选。",
+          "AI_GUIDE_TITLE": "三步开始使用",
+          "AI_GUIDE_INTRO": "从确定套餐到完成订阅配置，按顺序操作即可。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TEXT_1": "根据每月流量与设备数量，在基础版、旗舰版和团队版之间确定一档。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认当前设备系统是否满足所选客户端的运行条件，并核对在线设备数。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "依照所用客户端的文档导入订阅信息，完成后即可在设备上使用。",
+          "AI_CLOSING_TITLE": "选对套餐轻松连接",
+          "AI_CLOSING_TEXT": "先确认设备数量与流量需求，再按客户端文档完成订阅配置。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_QUESTION_1": "三档套餐应该怎么选？",
+          "AI_FAQ_ANSWER_1": "先看常用设备数量：1 至 3 台选基础版，4 至 5 台选旗舰版，多人共享或超过 5 台选团队版。再看月流量需求，300GB 以上建议旗舰版起步。",
+          "AI_FAQ_QUESTION_2": "年付比月付省多少？",
+          "AI_FAQ_ANSWER_2": "基础版年付 ¥150，相当于每月 ¥12.5；旗舰版 ¥350/年，每月约 ¥29；团队版 ¥850/年，每月约 ¥71。长期使用年付把月均成本降下来。",
+          "AI_FAQ_QUESTION_3": "同一账号能登录几台设备？",
+          "AI_FAQ_ANSWER_3": "基础版支持 3 台设备同时在线，旗舰版 5 台，团队版 20 台。超出数量时可关闭不用的设备，或升级到更高档方案。",
+          "AI_FAQ_QUESTION_4": "订阅链接如何在客户端导入？",
+          "AI_FAQ_ANSWER_4": "在账户内获取订阅链接后，打开对应平台的客户端，将链接粘贴到订阅或配置导入位置并保存，随后刷新节点列表即可使用。",
+          "AI_FAQ_QUESTION_5": "旗舰版的 IPLC 专线有什么作用？",
+          "AI_FAQ_ANSWER_5": "IPLC 专线主要针对游戏与实时通信优化，降低普通线路的绕行与波动，适合对延迟敏感的场景；日常浏览使用普通节点池亦可满足。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "aliyunkj.cn",
+    "host": "aliyunkj.cn"
+  },
+  "file_hashes": {
+    "index.html": "3538108084eea4d0989e1ff537d97475b732dc27bc23e2bc0348eeba3bbe3a14",
+    "sitemap.xml": "8a3ed29eace600aceb43a183a760d4c189eb49ea73cacb703f168d9a2d940d5d",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "b2c7c3f20768c313506e6df57acddba86aee4b76375d13f87ffb5cca907a4aa8",
+    "robots.txt": "121d6b574676c68460e6f9b064fb5361428ac1ce7aa3e64842507419eb7a2f05",
+    "001636c43da696012fb8de04bfe7d161.txt": "020c9893721c32ed196ad003a42c518652bf237ad7bb953ef73c355ee1980fd4"
+  },
+  "revision": "a44c14354950a04b4f0706f1940ca07b7b0b6816e35a41731fff54be5dd4494f"
+}
